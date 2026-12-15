@@ -1,0 +1,10 @@
+{
+  "name": "occam-code",
+  "version": "3.9.0",
+  "description": "Applies Occam's razor (אוקאם) to source code: decides which assumptions and components are actually required and which can go. Use whenever a request about code asks to: simplify or slim it down (פשט, תפשט, מה מיותר, מה אפשר להוריד), review it for unneeded parts, judge whether it is over-engineered or has too many layers, pick the most likely of competing explanations for a bug (איזה הסבר הכי סביר), or choose between alternative implementations (איזו דרך עדיפה). Also when someone asks for Occam on code. Not for routine fixes, features, explanations or refactors that do not ask what is necessary.",
+  "license": "MIT",
+  "author": {
+    "name": "mt221981"
+  },
+  "repository": "https://github.com/mt221981/occam-code"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "occam-code",
+  "owner": {
+    "name": "mt221981"
+  },
+  "plugins": [
+    {
+      "name": "occam-code",
+      "source": "./plugins/occam-code",
+      "description": "Occam's razor for source code: keep what is required, cut what is not, without breaking what outside code relies on.",
+      "version": "3.9.0"
+    }
+  ],
+  "description": "Occam's razor for source code, a Claude Code skill."
+}
