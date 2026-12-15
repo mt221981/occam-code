@@ -1,5 +1,7 @@
 # occam-code: Occam's razor for source code
 
+[עברית](README.he.md)
+
 A Claude Code skill that applies Occam's razor to code: keep what is actually required, cut what is not, and do not break what outside code relies on. It covers four kinds of request:
 - simplifying code;
 - reviewing code for unneeded parts;
