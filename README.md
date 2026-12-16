@@ -51,6 +51,8 @@ On "simplify this library / remove dead code" tasks, run without the ability to 
 - Python libraries only.
 - Model-based judging.
 - One-shot runs without human review.
+- **Application code (not a published library):** the Cut rule treats every name without a leading underscore as public. On a small application module, v3.9 kept an unused, undocumented wrapper class in 6/6 runs (no skill: 0/6) and flagged it for the owner. It broke nothing and kept every security check. See [`reports/round20_extra_checks.md`](reports/round20_extra_checks.md).
+- **Review, diagnosis and spec conflicts:** in a small comparison against no skill (Haiku and Opus, 3 runs per cell), no measurable difference was found, apart from one no-skill Haiku run that invented a pricing threshold.
 
 ## Contents
 - `plugins/occam-code/`: the plugin (the skill, v3.9).
